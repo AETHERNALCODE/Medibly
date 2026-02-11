@@ -32,6 +32,7 @@ This repository contains the **public framework and architecture** for Medibly â
 
 | Document | Description |
 |----------|-------------|
+| [WHITEPAPER.md](WHITEPAPER.md) | Origin story, vision, AI/agents, A2A commerce & Avalanche. |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | System design, frontend/backend structure, tech stack. |
 | [ROADMAP.md](ROADMAP.md) | Phase-based product and platform roadmap. |
 | [SECURITY.md](SECURITY.md) | How to report security issues. |
